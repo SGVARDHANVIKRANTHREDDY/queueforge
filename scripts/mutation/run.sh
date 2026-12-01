@@ -11,7 +11,7 @@
 #
 #   docker run --rm --network qf-race-net -v ${PWD}:/repo -w /repo `
 #     -e QF_DATABASE_URL='postgres://postgres:postgres@qf-race-pg:5432/queueforge?sslmode=disable' `
-#     golang:1.27.3-bookworm bash scripts/mutation/run.sh
+#     golang:1.27.4-bookworm bash scripts/mutation/run.sh
 #
 # Output goes to the screen and to evidence/mutation-<timestamp>.txt. Exit code 0 only if EVERY mutation
 # was caught. Set MUTATION_DRY_RUN=1 to only check that each pattern matches exactly once (no tests run).

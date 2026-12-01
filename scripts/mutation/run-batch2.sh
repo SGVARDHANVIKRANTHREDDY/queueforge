@@ -8,7 +8,7 @@
 #
 #   docker run --rm --network qf-race-net -v ${PWD}:/repo -w /repo `
 #     -e QF_DATABASE_URL='postgres://postgres:postgres@qf-race-pg:5432/queueforge?sslmode=disable' `
-#     golang:1.27.3-bookworm bash scripts/mutation/run-batch2.sh
+#     golang:1.27.4-bookworm bash scripts/mutation/run-batch2.sh
 #
 # MUTATION_DRY_RUN=1 only checks that each pattern matches once and shows the exact line it changes.
 set -uo pipefail
